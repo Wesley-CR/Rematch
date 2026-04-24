@@ -1,0 +1,485 @@
+rematch-oracle  | CONTAINER: starting up...
+rematch-oracle  | CONTAINER: first database startup, initializing...
+rematch-oracle  | CONTAINER: uncompressing database data files, please wait...
+rematch-oracle  | CONTAINER: done uncompressing database data files, duration: 3 seconds.
+rematch-oracle  | CONTAINER: starting up Oracle Database...
+rematch-oracle  | 
+rematch-oracle  | LSNRCTL for Linux: Version 23.26.1.0.0 - Production on 20-APR-2026 23:35:02
+rematch-oracle  | 
+rematch-oracle  | Copyright (c) 1991, 2026, Oracle.  All rights reserved.
+rematch-oracle  | 
+rematch-oracle  | Starting /opt/oracle/product/26ai/dbhomeFree/bin/tnslsnr: please wait...
+rematch-oracle  | 
+rematch-oracle  | TNSLSNR for Linux: Version 23.26.1.0.0 - Production
+rematch-oracle  | System parameter file is /opt/oracle/product/26ai/dbhomeFree/network/admin/listener.ora
+rematch-oracle  | Log messages written to /opt/oracle/diag/tnslsnr/47d70be60d4f/listener/alert/log.xml
+rematch-oracle  | Listening on: (DESCRIPTION=(ADDRESS=(PROTOCOL=ipc)(KEY=EXTPROC_FOR_FREE)))
+rematch-oracle  | Listening on: (DESCRIPTION=(ADDRESS=(PROTOCOL=tcp)(HOST=47d70be60d4f)(PORT=1521)))
+rematch-oracle  | 
+rematch-oracle  | Connecting to (DESCRIPTION=(ADDRESS=(PROTOCOL=IPC)(KEY=EXTPROC_FOR_FREE)))
+rematch-oracle  | STATUS of the LISTENER
+rematch-oracle  | ------------------------
+rematch-oracle  | Alias                     LISTENER
+rematch-oracle  | Version                   TNSLSNR for Linux: Version 23.26.1.0.0 - Production
+rematch-oracle  | Start Date                20-APR-2026 23:35:02
+rematch-oracle  | Uptime                    0 days 0 hr. 0 min. 0 sec
+rematch-oracle  | Trace Level               off
+rematch-oracle  | Security                  ON: Local OS Authentication
+rematch-oracle  | SNMP                      OFF
+rematch-oracle  | Default Service           FREE
+rematch-oracle  | Listener Parameter File   /opt/oracle/product/26ai/dbhomeFree/network/admin/listener.ora
+rematch-oracle  | Listener Log File         /opt/oracle/diag/tnslsnr/47d70be60d4f/listener/alert/log.xml
+rematch-oracle  | Listening Endpoints Summary...
+rematch-oracle  |   (DESCRIPTION=(ADDRESS=(PROTOCOL=ipc)(KEY=EXTPROC_FOR_FREE)))
+rematch-oracle  |   (DESCRIPTION=(ADDRESS=(PROTOCOL=tcp)(HOST=47d70be60d4f)(PORT=1521)))
+rematch-oracle  | The listener supports no services
+rematch-oracle  | The command completed successfully
+rematch-oracle  | ORACLE instance started.
+rematch-oracle  | 
+rematch-oracle  | Total System Global Area 1603375136 bytes
+rematch-oracle  | Fixed Size		    5009440 bytes
+rematch-oracle  | Variable Size		  587202560 bytes
+rematch-oracle  | Database Buffers	 1006632960 bytes
+rematch-oracle  | Redo Buffers		    4530176 bytes
+rematch-oracle  | Database mounted.
+rematch-oracle  | Database opened.
+rematch-oracle  | 
+rematch-oracle  | CONTAINER: Resetting SYS and SYSTEM passwords.
+rematch-oracle  | 
+rematch-oracle  | User altered.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | User altered.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | CONTAINER: Executing user-defined scripts...
+rematch-oracle  | 
+rematch-oracle  | CONTAINER: running /container-entrypoint-initdb.d/01_schema.sql ...
+rematch-oracle  | 
+rematch-oracle  | User created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | User altered.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Sequence created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Table created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Index created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Index created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Index created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Index created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Index created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Index created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Index created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Index created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Index created.
+rematch-oracle  | 
+rematch-oracle  | CONTAINER: DONE: running /container-entrypoint-initdb.d/01_schema.sql
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | CONTAINER: running /container-entrypoint-initdb.d/02_roles_users.sql ...
+rematch-oracle  | 
+rematch-oracle  | Role created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Role created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Role created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | User created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | User created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | User created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Grant succeeded.
+rematch-oracle  | 
+rematch-oracle  | CONTAINER: DONE: running /container-entrypoint-initdb.d/02_roles_users.sql
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | CONTAINER: running /container-entrypoint-initdb.d/03_seed_data.sql ...
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | 1 row created.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | Commit complete.
+rematch-oracle  | 
+rematch-oracle  | CONTAINER: DONE: running /container-entrypoint-initdb.d/03_seed_data.sql
+rematch-oracle  | 
+rematch-oracle  | CONTAINER: DONE: Executing user-defined scripts.
+rematch-oracle  | 
+rematch-oracle  | 
+rematch-oracle  | #########################
+rematch-oracle  | DATABASE IS READY TO USE!
+rematch-oracle  | #########################
+rematch-oracle  | 
+rematch-oracle  | ####################################################################
+rematch-oracle  | CONTAINER: The following output is now from the alert_FREE.log file:
+rematch-oracle  | ####################################################################
+rematch-oracle  | Unable to obtain current patch information due to error: 20013
+rematch-oracle  | ===========================================================
+rematch-oracle  | FREEPDB1(3):Autotune of undo retention is turned on. 
+rematch-oracle  | 2026-04-20T23:35:08.767975+00:00
+rematch-oracle  | FREEPDB1(3):Opening pdb with Resource Manager plan: DEFAULT_PLAN
+rematch-oracle  | Completed: Pluggable database FREEPDB1 opened read write 
+rematch-oracle  | Completed: ALTER DATABASE OPEN
+rematch-oracle  | 2026-04-20T23:35:09.667646+00:00
+rematch-oracle  | Thread 1 advanced to log sequence 12 (LGWR switch),  current SCN: 2264325
+rematch-oracle  |   Current log# 1 seq# 12 mem# 0: /opt/oracle/oradata/FREE/redo01.log
+rematch-oracle  | Thread 1 cannot allocate new log, sequence 13
+rematch-oracle  | Checkpoint not complete
+rematch-oracle  |   Current log# 1 seq# 12 mem# 0: /opt/oracle/oradata/FREE/redo01.log
+rematch-oracle  | 2026-04-20T23:35:10.763100+00:00
+rematch-oracle  | Thread 1 advanced to log sequence 13 (LGWR switch),  current SCN: 2264571
+rematch-oracle  |   Current log# 2 seq# 13 mem# 0: /opt/oracle/oradata/FREE/redo02.log
+rematch-oracle  | 2026-04-20T23:35:11.130888+00:00
+rematch-oracle  | Resize operation completed for file# 18, fname /opt/oracle/oradata/FREE/undotbs01.dbf, old size 11264K, new size 21504K
+rematch-oracle  | 2026-04-20T23:35:11.176689+00:00
+rematch-oracle  | Thread 1 advanced to log sequence 14 (LGWR switch),  current SCN: 2264665
+rematch-oracle  |   Current log# 1 seq# 14 mem# 0: /opt/oracle/oradata/FREE/redo01.log
+rematch-oracle  | Thread 1 cannot allocate new log, sequence 15
+rematch-oracle  | Checkpoint not complete
+rematch-oracle  |   Current log# 1 seq# 14 mem# 0: /opt/oracle/oradata/FREE/redo01.log
+rematch-oracle  | 2026-04-20T23:35:11.820058+00:00
+rematch-oracle  | Thread 1 advanced to log sequence 15 (LGWR switch),  current SCN: 2265254
+rematch-oracle  |   Current log# 2 seq# 15 mem# 0: /opt/oracle/oradata/FREE/redo02.log
+rematch-oracle  | 2026-04-20T23:35:12.236589+00:00
+rematch-oracle  | FREEPDB1(3):Resize operation completed for file# 23, fname /opt/oracle/oradata/FREE/FREEPDB1/undotbs01.dbf, old size 11264K, new size 21504K
+rematch-oracle  | 2026-04-20T23:35:15.586361+00:00
+rematch-oracle  | Thread 1 cannot allocate new log, sequence 16
+rematch-oracle  | Checkpoint not complete
+rematch-oracle  |   Current log# 2 seq# 15 mem# 0: /opt/oracle/oradata/FREE/redo02.log
+rematch-oracle  | 2026-04-20T23:35:15.685735+00:00
+rematch-oracle  | Thread 1 advanced to log sequence 16 (LGWR switch),  current SCN: 2265560
+rematch-oracle  |   Current log# 1 seq# 16 mem# 0: /opt/oracle/oradata/FREE/redo01.log
+rematch-oracle  | 2026-04-20T23:36:07.870833+00:00
+rematch-oracle  | TABLE SYS.WRP$_REPORTS: ADDED AUTOLIST FRAGMENT SYS_P405 (3) VALUES (( 1497016494, TO_DATE(' 2026-04-20 00:00:00', 'syyyy-mm-dd hh24:mi:ss', 'nls_calendar=gregorian') ))
+rematch-oracle  | TABLE SYS.WRP$_REPORTS_DETAILS: ADDED AUTOLIST FRAGMENT SYS_P406 (3) VALUES (( 1497016494, TO_DATE(' 2026-04-20 00:00:00', 'syyyy-mm-dd hh24:mi:ss', 'nls_calendar=gregorian') ))
+rematch-oracle  | TABLE SYS.WRP$_REPORTS_TIME_BANDS: ADDED AUTOLIST FRAGMENT SYS_P409 (3) VALUES (( 1497016494, TO_DATE(' 2026-04-20 00:00:00', 'syyyy-mm-dd hh24:mi:ss', 'nls_calendar=gregorian') ))
+rematch-oracle  | 2026-04-20T23:45:13.539317+00:00
+rematch-oracle  | Thread 1 advanced to log sequence 17 (LGWR switch),  current SCN: 2267219
+rematch-oracle  |   Current log# 2 seq# 17 mem# 0: /opt/oracle/oradata/FREE/redo02.log
+rematch-oracle  | 2026-04-20T23:45:15.018561+00:00
+rematch-oracle  | Thread 1 advanced to log sequence 18 (LGWR switch),  current SCN: 2269201
+rematch-oracle  |   Current log# 1 seq# 18 mem# 0: /opt/oracle/oradata/FREE/redo01.log
+rematch-oracle  | 2026-04-21T00:05:07.827419+00:00
+rematch-oracle  | FREEPDB1(3):TABLE SYS.ACTIVITY_TABLE$: ADDED INTERVAL PARTITION SYS_P337 (2) VALUES LESS THAN (202)
+rematch-oracle  | 2026-04-21T00:21:20.502535+00:00
+rematch-oracle  | Thread 1 advanced to log sequence 19 (LGWR switch),  current SCN: 2275106
+rematch-oracle  |   Current log# 2 seq# 19 mem# 0: /opt/oracle/oradata/FREE/redo02.log
